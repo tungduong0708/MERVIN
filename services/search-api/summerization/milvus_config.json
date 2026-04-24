@@ -1,0 +1,12 @@
+{
+  "milvus_host": "localhost",
+  "milvus_port": "19530",
+  "database_name": "aic_challenge_2025",
+  "collection_name": "summerization_embeddings",
+  "feature_dim": 768,
+  "index_type": "IVF_FLAT",
+  "metric_type": "COSINE",
+  "nlist": 1024,
+  "total_entries": 48039,
+  "insertion_time_seconds": 45.67
+}

@@ -1,0 +1,190 @@
+# ========================================
+# Data and Volumes
+# ========================================
+# Transcript search data
+services/search-api/transcript/data/timestamp_mappings/
+services/search-api/transcript/embeddings*
+
+# Visual search indexing
+backend
+indexing/visual/volumes/
+indexing/visual/__pycache__/
+
+# Transcript indexing
+indexing/transcript/setup-db/volumes/
+indexing/transcript/__pycache__/
+
+# Docker volumes
+indexing/docker/volumes/
+
+# Model cache (large ML models)
+services/search-api/model_cache/
+
+# ========================================
+# Python
+# ========================================
+# Virtual environments
+**/myenv/
+**/venv/
+**/.venv/
+**/env/
+**/.env/
+
+# Python cache
+**/__pycache__/
+*.py[cod]
+*$py.class
+*.so
+
+# Distribution / packaging
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# ========================================
+# Logs and Debugging
+# ========================================
+*.log
+services/search-api/transcript/logs/
+services/search-api/transcript/media-info/
+indexing/visual/*.log
+indexing/transcript/*.log
+
+# ========================================
+# Configuration Files (Sensitive Data)
+# ========================================
+*.env
+.env.local
+.env.*.local
+
+# Milvus configs (contain connection details)
+# services/search-api/milvus_config.json
+# services/search-api/transcript_milvus_config.json
+# indexing/visual/milvus_config.json
+# indexing/transcript/milvus_config.json
+
+# Other config files with potential sensitive data
+services/search-api/config.json
+services/search-api/transcript/*.json
+indexing/transcript/*.json
+
+# ========================================
+# Test and Submission
+# ========================================
+test/
+submission_p3/
+**/test_*.py
+**/*_test.py
+
+# ========================================
+# Node.js and Frontend
+# ========================================
+node_modules/
+.next/
+.nuxt/
+dist/
+
+# Lock files (optional - uncomment if you want to ignore)
+# package-lock.json
+# yarn.lock
+
+# Frontend specific
+frontend/app/components1
+frontend/app/home1
+frontend/.next/
+frontend/node_modules/
+frontend/out/
+frontend/build/
+
+# Image server
+services/image-server/node_modules/
+services/image-server/images/**
+!services/image-server/images/.gitkeep
+
+# Keyframe server
+services/keyframe-server/node_modules/
+
+# ========================================
+# IDE and Editor
+# ========================================
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+Thumbs.db
+
+# VS Code
+.vscode/*
+!.vscode/settings.json
+!.vscode/tasks.json
+!.vscode/launch.json
+!.vscode/extensions.json
+
+# PyCharm
+.idea/
+
+# ========================================
+# OS Generated
+# ========================================
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+Desktop.ini
+
+# ========================================
+# Large Data Files
+# ========================================
+# Embeddings and features
+*.npy
+*.npz
+*.pkl
+*.pickle
+*.h5
+*.hdf5
+embeddings.json
+**/embeddings.json
+*embeddings.json
+metadata.json
+**/metadata.json
+
+# Videos and images (usually stored elsewhere)
+*.mp4
+*.avi
+*.mov
+*.mkv
+*.jpg
+*.jpeg
+*.png
+*.gif
+
+# Except for test/sample files
+!**/test.*
+!**/sample.*
+
+# ========================================
+# Documentation Temporary Files
+# ========================================
+*.tmp
+*.bak
+*.backup
+*~
+**/model_cache/

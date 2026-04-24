@@ -1,0 +1,15 @@
+{
+  "milvus_host": "localhost",
+  "milvus_port": "19530",
+  "database_name": "aic_challenge_2025",
+  "collection_name": "transcript_embeddings",
+  "feature_dim": 768,
+  "index_type": "IVF_FLAT",
+  "metric_type": "COSINE",
+  "total_entries": 92819,
+  "embeddings_file": "F:\\Repositories\\AIC-HCM-Chmod\\backend\\transcript_query\\embeddings.json",
+  "creation_date": "2025-10-23 05:45:36",
+  "insertion_time_seconds": 26.017635583877563,
+  "nlist": 1024,
+  "batch_size": 1000
+}

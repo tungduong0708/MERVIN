@@ -1,0 +1,9 @@
+{
+    "milvus_host": "localhost",
+    "milvus_port": "19530",
+    "database_name": "aic_challenge_2025",
+    "collection_name": "pe_features",
+    "feature_dim": 1280,
+    "index_type": "IVF_FLAT",
+    "metric_type": "COSINE"
+}

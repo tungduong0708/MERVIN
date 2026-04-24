@@ -1,0 +1,16 @@
+{
+  "milvus_host": "localhost",
+  "milvus_port": "19530",
+  "database_name": "aic_challenge_2025",
+  "collection_name": "pe_features",
+  "feature_dim": 1280,
+  "index_type": "IVF_FLAT",
+  "metric_type": "COSINE",
+  "total_features": 855633,
+  "pe_features_path": "f:\\Repositories\\AIC-HCMC-2025\\data\\PE-Core-bigG-14-448",
+  "keyframes_path": "f:\\Repositories\\AIC-HCMC-2025\\data\\Keyframes",
+  "creation_date": "2025-11-07 12:40:34",
+  "insertion_time_seconds": 12130.092923402786,
+  "nlist": 2048,
+  "batch_size": 1000
+}

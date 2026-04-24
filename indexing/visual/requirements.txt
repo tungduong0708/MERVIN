@@ -1,0 +1,14 @@
+# Milvus Database Initialization Requirements
+# For AIC Challenge 2025 - VBS Text Search Database
+
+# Core dependencies
+pymilvus>=2.3.0
+numpy>=1.24.0
+tqdm>=4.65.0
+
+# Optional but recommended for better performance
+pandas>=2.0.0
+
+# For production deployments (optional)
+# psutil>=5.9.0  # For system monitoring
+# rich>=13.0.0   # For better console output

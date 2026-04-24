@@ -1,0 +1,19 @@
+{
+  "name": "keyframe-server",
+  "version": "1.0.0",
+  "description": "Local server to serve keyframe images",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "keywords": [
+    "keyframe",
+    "static-server"
+  ],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "express": "^4.18.2",
+    "cors": "^2.8.5"
+  }
+}
